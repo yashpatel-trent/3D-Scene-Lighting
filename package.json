@@ -1,0 +1,19 @@
+{
+  "name": "3d-scene-lighting",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "tsc",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mv-redux": "^0.1.9"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}

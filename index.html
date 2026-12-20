@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="./src/main.ts"></script>
+    <title>COIS-4480H Assignment 3 - Yash Patel</title>
+</head>
+<body>
+    <canvas width="720" height="720"></canvas>
+
+    <form class="menu" id="scene-menu">
+        <p class="selected">Selected: <b id="selected-name">nothing</b></p>
+        <p class="hint">Click an object to select it. Click empty space to deselect.</p>
+        <hr>
+        <fieldset id="transform" disabled>
+            <div class="group">
+                <p>
+                    <label for="obj-px">Position <i>x</i></label>
+                    <input id="obj-px" type="range" min="-5" max="5" step="0.05" value="0">
+                    <span aria-hidden="true">0.00</span>
+                </p>
+                <p>
+                    <label for="obj-py">Position <i>y</i></label>
+                    <input id="obj-py" type="range" min="0" max="4" step="0.05" value="0">
+                    <span aria-hidden="true">0.00</span>
+                </p>
+                <p>
+                    <label for="obj-pz">Position <i>z</i></label>
+                    <input id="obj-pz" type="range" min="-5" max="5" step="0.05" value="0">
+                    <span aria-hidden="true">0.00</span>
+                </p>
+            </div>
+            <hr>
+            <div class="group">
+                <p>
+                    <label for="obj-rx">Rotation <i>x</i></label>
+                    <input id="obj-rx" type="range" min="-180" max="180" step="1" value="0">
+                    <span aria-hidden="true">0.00</span>
+                </p>
+                <p>
+                    <label for="obj-ry">Rotation <i>y</i></label>
+                    <input id="obj-ry" type="range" min="-180" max="180" step="1" value="0">
+                    <span aria-hidden="true">0.00</span>
+                </p>
+                <p>
+                    <label for="obj-rz">Rotation <i>z</i></label>
+                    <input id="obj-rz" type="range" min="-180" max="180" step="1" value="0">
+                    <span aria-hidden="true">0.00</span>
+                </p>
+            </div>
+            <hr>
+            <div class="group">
+                <p>
+                    <label for="obj-sx">Scale <i>x</i></label>
+                    <input id="obj-sx" type="range" min="0.25" max="3" step="0.05" value="1">
+                    <span aria-hidden="true">1.00</span>
+                </p>
+                <p>
+                    <label for="obj-sy">Scale <i>y</i></label>
+                    <input id="obj-sy" type="range" min="0.25" max="3" step="0.05" value="1">
+                    <span aria-hidden="true">1.00</span>
+                </p>
+                <p>
+                    <label for="obj-sz">Scale <i>z</i></label>
+                    <input id="obj-sz" type="range" min="0.25" max="3" step="0.05" value="1">
+                    <span aria-hidden="true">1.00</span>
+                </p>
+            </div>
+        </fieldset>
+        <hr>
+        <div class="group checks">
+            <p><label><input id="animate-lights" type="checkbox" checked> Move the lights</label></p>
+            <p><label><input id="use-specular" type="checkbox" checked> Use specular maps</label></p>
+            <p><label><input id="use-normal" type="checkbox" checked> Use normal maps</label></p>
+        </div>
+    </form>
+</body>
+</html>
